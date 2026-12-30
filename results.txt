@@ -1,1 +1,20 @@
+LINEAR REGRESSION MODEL RESULTS
 
+Dataset: Small Sample Dataset
+
+Actual Values:
+[2, 4, 6, 8, 10]
+
+Predicted Values:
+[2, 4, 6, 8, 10]
+
+Model Used:
+Linear Regression
+
+Evaluation Metric:
+Mean Squared Error (MSE)
+
+MSE: 0.0
+
+Conclusion:
+The Linear Regression model was trained successfully on the sample dataset. It predicted the values accurately with zero training error.
